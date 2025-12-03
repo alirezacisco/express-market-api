@@ -5,51 +5,51 @@ Designed for **managing products, users, orders, payments, and authentication** 
 
 ## FEATURES
 
--User managment with roles (Admin / Seller / User)
--Email sending system with nodemailer.js
--Full CRUD for products
--Reviews and ratings by users for products
--Shopping cart and order managment
--**Online payment gateway integration**
--**JWT authentication and authorization with access token and refresh token and sessions**
--**Cookies for authentication**
--**Users can logout from current session or terminate all other sessions**
--Users have balance and can buy products with it.
--Users can see order history and cancel any order
--Full user dashboard settings (reset password, change username, change avatar and ...)
--**Upload and manage product images and user avatars**
--packages that contain cash and gem balance and users can buy
--Product filtering, search, and pagination
--Orders filtering, search, and pagination
--Central and strong Error Handler
--Full security against attacks like: nosql injection, hpp, and more
--Rate limiting
--Clean and scalable project structure
+- User managment with roles (Admin / Seller / User)
+- Email sending system with nodemailer.js
+- Full CRUD for products
+- Reviews and ratings by users for products
+- Shopping cart and order managment
+- **Online payment gateway integration**
+- **JWT authentication and authorization with access token and refresh token and sessions**
+- **Cookies for authentication**
+- **Users can logout from current session or terminate all other sessions**
+- Users have balance and can buy products with it.
+- Users can see order history and cancel any order
+- Full user dashboard settings (reset password, change username, change avatar and ...)
+- **Upload and manage product images and user avatars**
+- packages that contain cash and gem balance and users can buy
+- Product filtering, search, and pagination
+- Orders filtering, search, and pagination
+- Central and strong Error Handler
+- Full security against attacks like: nosql injection, hpp, and more
+- Rate limiting
+- Clean and scalable project structure
 
 ## TECHNOLOGIES
 
--**Node.js** - JavaScript runtime
--**Express.js** - Web Framework
--**MongoDB** - noSQL database
--**Mongoose** - mongoDB odm
--**JWT** - Authentication
--**multer** - uploading files
--**cookie-parser** - parsing cookies
--**nodemailer** - sending emails
--**nanoid** - generating random id
--**morgan** - logging in console
--**dotenv** - reading env vars
--**express-mongo-sanitize** - preventing mongoDB injection
--**express-rate-limit** - rate limiting
--**express-useragent** - saving user browser and os in session
--**bcryptjs** - hashing users password in DB
--**axios** - sending requests
--**nodemon** - running the application
--**zibal payment gateway** - iranian payment gateway
+- **Node.js** - JavaScript runtime
+- **Express.js** - Web Framework
+- **MongoDB** - noSQL database
+- **Mongoose** - mongoDB odm
+- **JWT** - Authentication
+- **multer** - uploading files
+- **cookie-parser** - parsing cookies
+- **nodemailer** - sending emails
+- **nanoid** - generating random id
+- **morgan** - logging in console
+- **dotenv** - reading env vars
+- **express-mongo-sanitize** - preventing mongoDB injection
+- **express-rate-limit** - rate limiting
+- **express-useragent** - saving user browser and os in session
+- **bcryptjs** - hashing users password in DB
+- **axios** - sending requests
+- **nodemon** - running the application
+- **zibal payment gateway** - iranian payment gateway
 
 ## ENV VARIABLES
 
--create a .env file and add:
+- create a .env file and add:
 
 NODE_ENV=development
 DB=mongodb connection string
