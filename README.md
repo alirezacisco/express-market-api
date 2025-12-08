@@ -83,7 +83,7 @@ cd express-market-api
 npm install
 ```
 
-### Create .enc file
+### Create .env file
 
 ### Run the project
 ```bash
