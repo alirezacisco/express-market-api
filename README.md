@@ -1,4 +1,4 @@
-# EXPRESS-MARKET API
+# EXPRESS-MARKET
 
 A **modern and fast e-commerce API** built with Node.js, Express.js, MongoDB and ... .
 Designed for **managing products, users, orders, payments, and authentication** with high security and scalability.
