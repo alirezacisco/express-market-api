@@ -78,8 +78,8 @@ EMAIL_PASS=password
 
 ### INSTALLATION
 ```bash
-git clone https://github.com/alirezacisco/express-market-api.git
-cd express-market-api
+git clone https://github.com/alireza-zx/express-market.git
+cd express-market
 npm install
 ```
 
